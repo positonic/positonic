@@ -1,37 +1,45 @@
-# Hi, I'm James 🌱🌍 
+# Hi, I'm James
 
-I'm a builder and product leader 🛠 who's passionate about using technology to improve co-ordination in order to fund the commons, pay for public goods and address the greater issues in our time including - social and environmental problems and funding open source software. 
+I build open-source tools for teams of people and AI agents, and the delivery rules that let those teams trust what agents ship.
 
-I believe public blockchains and Zero Knowledge enable co-ordination and collaboration in ground breaking ways, and I'm always looking to unlock new portals that didn't previously exist in order to beam us into a better future.
+Founder of [Exponential](https://www.exponential.im). Director & CTO at [Syntrofi](https://syntro.fi). Based in Berlin.
 
-### Currently working on:
+## Now
 
-🛠️ [Hyperstaker](https://hyperstaker.com)
+**[Exponential](https://github.com/exponential-im/exponential)** · founder
 
-💖 [Akashic](https://akashic.xyz)
+An open-source (AGPL-3.0), self-hostable workspace for goals, projects, meetings and decisions, built for teams where some of the members are agents.
 
-🎯 [Exponential.im](https://exponential.im)
+- Agents act through typed tools under their own scoped identity, and every action is attributed to the agent that took it.
+- A decision can name the people or roles who must approve it. An agent can draft a decision; only a person can accept one.
+- [exponential-mcp](https://github.com/exponential-im/exponential-mcp) and [exponential-cli](https://github.com/exponential-im/exponential-cli) let Claude, Codex and other agents work in a workspace.
+- [skills](https://github.com/exponential-im/skills) covers the path from an agreed plan to a merged pull request, built on mattpocock/skills.
 
+**[CLEAR](https://github.com/CLEAR-Initiative)** · lead architect, via Syntrofi
 
-### Recently:
+Crisis early-warning for the Norwegian Refugee Council. Conflict feeds, field reports and other signals go into one pipeline, and LLMs classify, group and summarise them for field teams.
 
-🏡 [Funding the commons residency](https://www.fundingthecommons.io/residencies) - Curated and co-ran
+- [clear-pipeline](https://github.com/CLEAR-Initiative/clear-pipeline), [clear-api](https://github.com/CLEAR-Initiative/clear-api) and [clear-mcp](https://github.com/CLEAR-Initiative/clear-mcp), a read-only MCP server over CLEAR data.
+- I wrote the release standards the team ships under: AI is the first reviewer on every pull request, four review tiers set which changes can merge without a person, and the approval gate is a deterministic CI job.
 
-🖥️ [Funding the commons virtual hackathon](https://www.fundingthecommons.io/hackathons) - Designed and co-ran
+**[Funding the Commons](https://www.fundingthecommons.io)** · product & program lead
 
+Builder programmes for public goods, including a quadratic funding round for internet freedom tools with the Tor Project.
 
-### Previous work includes:
+## Writing
 
-🌱 Co-founder of Toucan.earth, with aims to rapidly scale the impact of planet-positive projects by turning carbon credits into tokens on public blockchains
+- [The Exponential Method](https://www.exponential.im/docs/method): how a team of people and agents keeps its priorities, decisions and commitments written down and current
+- [We Gave Our AI Assistant Tickets, Not Admin Rights](https://www.exponential.im/blog/ai-assistant-tickets-not-admin-rights)
+- [You Don't Need a Smarter Router. You Need State.](https://www.exponential.im/blog/you-dont-need-a-smarter-router)
+- [The Self-Steering Method](https://www.exponential.im/blog/the-self-steering-method)
 
-🌴 Founding member of KlimaDAO.finance (🌳,🌳), which fights climate change through it's digital carbon backed currency
+## Earlier
 
-❤️ Previous tech lead at Giveth.io
+- Co-founder, CTO and head of product at [Toucan](https://toucan.earth), carbon-market infrastructure
+- Founding member of KlimaDAO
+- Tech lead at [Giveth](https://giveth.io), where I architected the Impact Graph
+- Product owner for Gitcoin's GTC staking
 
-⚗️ Preious tech lead on Copper at Alchemist
+## Get in touch
 
-Let's build out own utopian future where technology serves as a catalyst for positive change for us all! 🌿🌐
-
-Follow me to join my journey, and please reach out so I can do the same! 
-
-<a href="https://stackoverflow.com/users/382135/positonic"><img src="https://stackoverflow.com/users/flair/382135.png" width="208" height="58" alt="profile for Positonic at Stack Overflow, Q&amp;A for professional and enthusiast programmers" title="profile for Positonic at Stack Overflow, Q&amp;A for professional and enthusiast programmers"></a>
+[jamesfarrell.me](https://jamesfarrell.me) · [LinkedIn](https://www.linkedin.com/in/jamespfarrell) · [X](https://x.com/positonic)
